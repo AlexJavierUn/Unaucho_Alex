@@ -1,0 +1,9 @@
+Análisis
+
+Los datos del contacto se almacenan en un objeto de la clase Contact. Este objeto contiene atributos como nombre, teléfono, email, calle, ciudad, estado y ZIP. 
+
+El objeto es enviado entre actividades usando Intent y Serializable. En la actividad principal, este objeto puede ser almacenado en una lista o en una base de datos dependiendo de la implementación del proyecto.
+
+
+La navegación entre pantallas se realiza mediante Activities. Se utiliza un Intent para abrir la actividad AddEditContactActivity desde la actividad principal. 
+
