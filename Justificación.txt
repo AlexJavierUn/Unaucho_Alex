@@ -1,0 +1,13 @@
+Justificación 
+
+Los cambios se realizaron en la clase AddEditContactActivity, específicamente en el método guardarContacto y en el control de salida de la actividad.
+
+Se eligió este lugar porque es donde se procesan los datos ingresados por el usuario antes de ser enviados o guardados. Esto permite validar y transformar la información correctamente antes de almacenarla.
+
+Para la normalización del teléfono, se implementó una transformación que elimina espacios y guiones antes de validar la longitud. Esto asegura que la validación se realice únicamente sobre los dígitos, tal como se solicita en los requerimientos.
+
+Para la detección de cambios no guardados, se almacenaron los valores originales de los campos al iniciar la actividad. Luego se compararon con los valores actuales mediante el método hayCambios. Esto permite identificar si el usuario ha modificado algún campo.
+
+Uno de los problemas encontrados fue detectar correctamente los cambios cuando el usuario modifica un valor y luego lo regresa al estado original. Este problema se resolvió comparando los valores actuales con los originales utilizando el método equals.
+
+También se implementó un cuadro de diálogo que advierte al usuario cuando intenta salir sin guardar cambios. Esto mejora la experiencia del usuario y evita la pérdida de información.
